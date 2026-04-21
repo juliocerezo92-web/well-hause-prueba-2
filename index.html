@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido a Well-House</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            margin: 0 10px;
+        }
+
+        .cta-button:hover {
+            background-color: #ff5252;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .cta-button-secondary {
+            background-color: transparent;
+            border: 2px solid white;
+        }
+
+        .cta-button-secondary:hover {
+            background-color: white;
+            color: #667eea;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        /* Secciones */
+        section {
+            margin-bottom: 80px;
+        }
+
+        section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            color: #667eea;
+            text-align: center;
+        }
+
+        /* Tarjetas de contenido */
+        .cards-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Redes Sociales */
+        .social-links {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 50px;
+            height: 50px;
+            margin: 0 15px;
+            background-color: #667eea;
+            color: white;
+            border-radius: 50%;
+            line-height: 50px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            font-size: 1.5rem;
+        }
+
+        .social-links a:hover {
+            background-color: #ff6b6b;
+            transform: scale(1.1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin: 10px 0;
+        }
+
+        /* Video Container */
+        .video-container {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border-radius: 10px;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            .cta-button {
+                display: block;
+                margin: 10px auto;
+            }
+
+            section h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>🎬 Bienvenido a Well-House</h1>
+        <p>Descubre contenido increíble, tutoriales y mucho más</p>
+        <div>
+            <a href="https://www.youtube.com/@tucanal" class="cta-button">Suscribirse Ahora</a>
+            <a href="#contenido" class="cta-button cta-button-secondary">Explorar Contenido</a>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main>
+        <!-- Sección Acerca de -->
+        <section>
+            <h2>📺 Acerca de Nuestro Canal</h2>
+            <p style="text-align: center; font-size: 1.1rem; color: #666; max-width: 800px; margin: 0 auto;">
+                En Well-House creamos contenido de calidad dedicado a [tu tema específico]. 
+                Nuestro objetivo es inspirar, educar y entretener a nuestra comunidad. 
+                Únete a miles de suscriptores que ya forman parte de nuestra familia.
+            </p>
+        </section>
+
+        <!-- Sección de Contenido -->
+        <section id="contenido">
+            <h2>📚 Nuestro Contenido</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <div class="card-icon">🎓</div>
+                    <h3>Tutoriales</h3>
+                    <p>Aprende paso a paso con nuestros tutoriales completos y fáciles de seguir.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">💡</div>
+                    <h3>Tips y Trucos</h3>
+                    <p>Descubre consejos útiles para mejorar tus habilidades y conocimientos.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Desafíos</h3>
+                    <p>Participa en emocionantes desafíos y gana premios increíbles.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Video Destacado -->
+        <section>
+            <h2>🌟 Video Destacado</h2>
+            <div class="video-container">
+                <!-- Reemplaza con tu ID de video de YouTube -->
+                <iframe width="800" height="450" src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                    title="YouTube video player" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- Sección de Llamada a la Acción -->
+        <section style="text-align: center; padding: 40px; background-color: #f8f9fa; border-radius: 10px;">
+            <h2>¿No te has suscrito aún?</h2>
+            <p style="font-size: 1.1rem; margin-bottom: 30px; color: #666;">
+                Suscribete ahora para no perderte ningún video nuevo y recibe notificaciones 🔔
+            </p>
+            <a href="https://www.youtube.com/@tucanal" class="cta-button">Suscribirse Ahora</a>
+        </section>
+
+        <!-- Redes Sociales -->
+        <section style="text-align: center;">
+            <h2>Síguenos en Nuestras Redes</h2>
+            <div class="social-links">
+                <a href="https://youtube.com/@tucanal" title="YouTube">📺</a>
+                <a href="https://instagram.com/tucanal" title="Instagram">📷</a>
+                <a href="https://twitter.com/tucanal" title="Twitter">𝕏</a>
+                <a href="https://facebook.com/tucanal" title="Facebook">f</a>
+                <a href="https://tiktok.com/@tucanal" title="TikTok">🎵</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Well-House. Todos los derechos reservados.</p>
+        <p>Gracias por ser parte de nuestra comunidad 💜</p>
+    </footer>
+</body>
+</html>
