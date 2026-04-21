@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 36 33% 95%;        /* #F2EDE5 beige cálido */
+    --foreground: 0 0% 5%;           /* #0D0D0D casi negro */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 5%;
+    --primary: 0 0% 5%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 100%;
+    --secondary-foreground: 0 0% 5%;
+    --muted: 36 33% 95%;
+    --muted-foreground: 0 0% 42%;
+    --accent: 100 7% 46%;            /* #737E6B verde sage */
+    --accent-foreground: 0 0% 100%;
+    --border: 30 21% 87%;
+    --input: 30 21% 87%;
+    --ring: 0 0% 5%;
+    --radius: 14px;
+
+    --text-secondary: 0 0% 23%;
+    --text-muted: 0 0% 42%;
+    --surface-warm: 36 33% 95%;
+    --surface-white: 0 0% 100%;
+    --surface-dark: 0 0% 5%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .container-well {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-pill {
+    @apply rounded-full px-6 py-2.5 font-medium transition-all;
+  }
+
+  .btn-primary {
+    @apply btn-pill bg-foreground text-primary-foreground hover:opacity-90;
+  }
+
+  .btn-secondary {
+    @apply btn-pill border-2 border-foreground text-foreground hover:bg-foreground hover:text-primary-foreground;
+  }
+
+  .heading-1 {
+    @apply font-heading text-5xl md:text-6xl font-semibold leading-tight;
+  }
+
+  .heading-2 {
+    @apply font-heading text-4xl md:text-5xl font-semibold leading-tight;
+  }
+
+  .heading-3 {
+    @apply font-heading text-2xl md:text-3xl font-semibold;
+  }
+
+  .body-sm {
+    @apply font-body text-sm text-text-muted;
+  }
+
+  .badge-accent {
+    @apply inline-block px-2 py-1 text-xs font-medium bg-accent/10 text-accent rounded-full;
+  }
+}
+
+/* Scroll bar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--muted-foreground));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--foreground));
+}
